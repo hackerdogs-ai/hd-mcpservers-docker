@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  ais-mcp:
+    image: hackerdogs/ais-mcp:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ais-mcp
+    ports:
+      - "8713:8713"
+    environment:
+      - MCP_TRANSPORT=streamable-http
+      - MCP_PORT=8713
+      - AISSTREAM_API_KEY=${AISSTREAM_API_KEY:-}
+    restart: unless-stopped
