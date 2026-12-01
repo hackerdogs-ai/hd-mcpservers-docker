@@ -33,7 +33,7 @@ Each tool is wrapped as a [Model Context Protocol (MCP)](https://modelcontextpro
 ## Table of Contents
 
 - [Installing in Hackerdogs](#installing-in-hackerdogs)
-- [Tool Registry](#tool-registry) — all 400 MCP servers
+- [Tool Registry](#tool-registry) — all 401 MCP servers
 - [Deploy Individual Servers (Without the Farm)](#deploy-individual-servers-without-the-farm)
 - [Environment Variables](#environment-variables) · [URL-Based File Ingestion](#url-based-file-ingestion)
 - [MCP Farm](#mcp-farm) — local and production Docker deployment
@@ -481,6 +481,7 @@ Complete catalog of all **400** MCP servers registered in [`mcpfarm/port-map.jso
 | 398 | [acuvity-mcp-server-arjun-mcp](./acuvity-mcp-server-arjun-mcp/) | [Arjun](https://github.com/s0md3v/Arjun) | HTTP parameter discovery tool for finding hidden GET and POST parameters in web applications | 8710 | `hackerdogs/acuvity-mcp-server-arjun-mcp` | recon |
 | 399 | [acuvity-mcp-server-assetfinder-mcp](./acuvity-mcp-server-assetfinder-mcp/) | [Assetfinder](https://github.com/tomnomnom/assetfinder) | fast passive subdomain enumeration tool by Tom Hudson | 8711 | `hackerdogs/acuvity-mcp-server-assetfinder-mcp` | recon |
 | 400 | [hackerdogs-mcp-server-mcp](./hackerdogs-mcp-server-mcp/) | [Hackerdogs](https://hackerdogs.ai) | Hackerdogs platform MCP integration (remote URL) | 8712 | `https://mcp.hackerdogs.ai/mcp` | misc |
+| 401 | [ais-mcp](./ais-mcp/) | [AISStream](https://aisstream.io) | live AIS ship positions, identity data and area snapshots (free API key) | 8713 | `hackerdogs/ais-mcp` | osint |
 
 ### Port Allocation
 
@@ -489,8 +490,8 @@ Complete catalog of all **400** MCP servers registered in [`mcpfarm/port-map.jso
 | 8100–8116 | Core / early security tools | 17 |
 | 8200–8365 | Offensive / extended security | 166 |
 | 8366–8379 | Threat intel & OSINT | 14 |
-| 8400–8712 | Cloud, OSINT, developer & utility | 203 |
-| **Total** | | **400** |
+| 8400–8713 | Cloud, OSINT, developer & utility | 204 |
+| **Total** | | **401** |
 
 > **Note:** A few per-tool `docker-compose.yml` files still hardcode older ports. Prefer the ports in this table (and `port-map.json`) for standalone and farm deploys.
 

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ais-mcp": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "MCP_TRANSPORT", "-e", "MCP_PORT", "-e", "AISSTREAM_API_KEY", "hackerdogs/ais-mcp:latest"],
+      "env": {
+        "MCP_TRANSPORT": "stdio",
+        "MCP_PORT": "8713",
+        "AISSTREAM_API_KEY": ""
+      }
+    }
+  }
+}

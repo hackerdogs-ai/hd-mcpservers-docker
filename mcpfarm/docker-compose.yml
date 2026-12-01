@@ -7039,6 +7039,25 @@ services:
         max-file: "3"
 
 
+  ais-mcp:
+    image: hackerdogs/ais-mcp:latest
+    container_name: ais-mcp
+    environment:
+      - MCP_TRANSPORT=streamable-http
+      - MCP_PORT=8713
+      - AISSTREAM_API_KEY=${AISSTREAM_API_KEY}
+    ports:
+      - "8713:8713"
+    networks:
+      - mcpfarm
+    restart: 'no'
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+
 networks:
   mcpfarm:
     name: mcpfarm_internal

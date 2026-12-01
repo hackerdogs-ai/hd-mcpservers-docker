@@ -2640,5 +2640,13 @@
     "category": "core",
     "env": [],
     "url": "https://mcp.hackerdogs.ai/mcp"
+  },
+  "ais-mcp": {
+    "port": 8713,
+    "image": "hackerdogs/ais-mcp:latest",
+    "category": "osint",
+    "env": [
+      "AISSTREAM_API_KEY"
+    ]
   }
 }
